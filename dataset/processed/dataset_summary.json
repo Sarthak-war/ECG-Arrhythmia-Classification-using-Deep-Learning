@@ -1,0 +1,19 @@
+{
+  "n_records": 48,
+  "total_beats": 109452,
+  "segment_length_samples": 256,
+  "segment_length_ms": 711.11,
+  "sampling_rate_hz": 360.0,
+  "pre_r_samples": 90,
+  "post_r_samples": 166,
+  "class_counts": {
+    "N": 90594,
+    "S": 2781,
+    "V": 7235,
+    "F": 802,
+    "Q": 8040
+  },
+  "median_rr_ms": 763.89,
+  "mean_signal_duration_sec": 1805.56,
+  "npz_path": "C:\\Users\\keshe\\OneDrive\\Desktop\\2104038\\ecg-arrhythmia-classification\\dataset\\processed\\mitbih_beats.npz"
+}

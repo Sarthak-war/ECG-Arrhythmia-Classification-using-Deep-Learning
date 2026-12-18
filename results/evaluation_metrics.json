@@ -1,0 +1,95 @@
+{
+  "test_records": [
+    "102",
+    "111",
+    "200",
+    "209",
+    "213",
+    "214",
+    "215",
+    "219"
+  ],
+  "n_test_records": 8,
+  "n_test_beats": 20940,
+  "accuracy": 0.8935,
+  "macro_precision": 0.5549,
+  "macro_recall": 0.6178,
+  "macro_f1": 0.58,
+  "weighted_precision": 0.8949,
+  "weighted_recall": 0.8935,
+  "weighted_f1": 0.8929,
+  "per_class": {
+    "N": {
+      "description": "Normal Beat",
+      "precision": 0.9491,
+      "recall": 0.9218,
+      "f1_score": 0.9353,
+      "support": 16501
+    },
+    "S": {
+      "description": "Supraventricular Ectopic Beat",
+      "precision": 0.1819,
+      "recall": 0.3481,
+      "f1_score": 0.239,
+      "support": 451
+    },
+    "V": {
+      "description": "Ventricular Ectopic Beat",
+      "precision": 0.7842,
+      "recall": 0.821,
+      "f1_score": 0.8022,
+      "support": 1536
+    },
+    "F": {
+      "description": "Fusion Beat",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support": 367
+    },
+    "Q": {
+      "description": "Unknown / Paced Beat",
+      "precision": 0.8592,
+      "recall": 0.9981,
+      "f1_score": 0.9235,
+      "support": 2085
+    }
+  },
+  "confusion_matrix": [
+    [
+      15211,
+      683,
+      251,
+      16,
+      340
+    ],
+    [
+      294,
+      157,
+      0,
+      0,
+      0
+    ],
+    [
+      249,
+      21,
+      1261,
+      4,
+      1
+    ],
+    [
+      270,
+      2,
+      95,
+      0,
+      0
+    ],
+    [
+      3,
+      0,
+      1,
+      0,
+      2081
+    ]
+  ]
+}

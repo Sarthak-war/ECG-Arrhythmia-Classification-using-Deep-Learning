@@ -1,0 +1,28 @@
+MIT-BIH ECG Arrhythmia 1D CNN — Held-Out Patient Evaluation Report
+========================================================================
+Test Patients (8): 102, 111, 200, 209, 213, 214, 215, 219
+Total Test Heartbeats: 20,940
+Overall Accuracy:      0.8935
+Macro Precision:       0.5549
+Macro Recall:          0.6178
+Macro F1-Score:        0.5800
+Weighted F1-Score:     0.8929
+
+                                   precision    recall  f1-score   support
+
+                  N (Normal Beat)     0.9491    0.9218    0.9353     16501
+S (Supraventricular Ectopic Beat)     0.1819    0.3481    0.2390       451
+     V (Ventricular Ectopic Beat)     0.7842    0.8210    0.8022      1536
+                  F (Fusion Beat)     0.0000    0.0000    0.0000       367
+         Q (Unknown / Paced Beat)     0.8592    0.9981    0.9235      2085
+
+                         accuracy                         0.8935     20940
+                        macro avg     0.5549    0.6178    0.5800     20940
+                     weighted avg     0.8949    0.8935    0.8929     20940
+
+Confusion Matrix (rows=True, cols=Predicted [N, S, V, F, Q]):
+[[15211,   683,   251,    16,   340],
+ [  294,   157,     0,     0,     0],
+ [  249,    21,  1261,     4,     1],
+ [  270,     2,    95,     0,     0],
+ [    3,     0,     1,     0,  2081]]
